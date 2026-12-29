@@ -5,6 +5,7 @@ service:
   port: 7111
 
 image:
+  repository: geonidas27/techtrends
   pullPolicy: Always
 
 replicaCount: 5
